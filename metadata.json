@@ -1,0 +1,5 @@
+{
+  "name": "Cloud Run Resource Selector",
+  "description": "An intelligent tool that analyzes your workload description and recommends the best Google Cloud Run resource type (Service, Job, or Worker pool) for your deployment needs using Gemini.",
+  "requestFramePermissions": []
+}
